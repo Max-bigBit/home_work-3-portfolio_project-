@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Циганко Максим — Портфоліо</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@400;700&family=Anek+Kannada:wght@500&family=Anek+Tamil:wght@300;400;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header" id="home">
+    <div class="container">
+      <nav class="nav" aria-label="Головна навігація">
+        <ul class="nav__list" id="nav-menu">
+          <li class="nav__item">
+            <a href="#home" class="nav__link nav__link--active" data-ua="Основна" data-en="Home">Основна</a>
+          </li>
+          <li class="nav__item">
+            <a href="#about" class="nav__link" data-ua="Про мене" data-en="About me">Про мене</a>
+          </li>
+          <li class="nav__item">
+            <a href="#skills" class="nav__link" data-ua="Навички" data-en="Skills">Навички</a>
+          </li>
+          <li class="nav__item">
+            <a href="#portfolio" class="nav__link" data-ua="Портфоліо" data-en="Portfolio">Портфоліо</a>
+          </li>
+          <li class="nav__item">
+            <a href="#contacts" class="nav__link" data-ua="Контакти" data-en="Contacts">Контакти</a>
+          </li>
+
+          <!-- Перемикач мови всередині мобільного меню -->
+          <li class="nav__lang-mobile">
+            <button type="button" class="lang-btn lang-btn--active" data-lang="ua">UA</button>
+            <span class="lang-sep">|</span>
+            <button type="button" class="lang-btn" data-lang="en">EN</button>
+          </li>
+        </ul>
+
+        <!-- Кнопка бургер-меню для мобільної верстки -->
+        <button type="button" class="burger" id="burger-btn" aria-label="Відкрити меню" aria-expanded="false">
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main class="main">
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero__top">
+          <h1 class="hero__title" data-ua="Циганко<br>Максим" data-en="Tsyhanko<br>Maksym">
+            Циганко<br>Максим
+          </h1>
+
+          <p class="hero__subtitle" data-ua="Студент інженерії програмного забезпечення<br>18 років, Кривий Ріг" data-en="Software Engineering Student<br>18 years old, Kryvyi Rih">
+            Студент інженерії програмного забезпечення<br>18 років, Кривий Ріг
+          </p>
+
+          <div class="hero__lang" aria-label="Перемикач мови">
+            <button type="button" class="lang-btn lang-btn--active" data-lang="ua">UA</button>
+            <span class="lang-sep">|</span>
+            <button type="button" class="lang-btn" data-lang="en">EN</button>
+          </div>
+        </div>
+
+        <figure class="hero__figure">
+            <!-- photo_one // для зручного, швидкого пошуку-->
+          <img src="assets/images/me.jpg" alt="Циганко Максим у парку" class="hero__img">
+        </figure>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about section-gray" id="about">
+      <div class="container container--narrow">
+        <h2 class="section-title" data-ua="Про мене" data-en="About me">Про мене</h2>
+        
+        <div class="about__content">
+          <p class="about__text" data-ua="Протягом 11 років професійно займався інструментальною музикою та маю початкову музичну освіту." data-en="For 11 years I was professionally engaged in instrumental music and have a primary music education.">
+            Протягом 11 років професійно займався інструментальною музикою та маю початкову музичну освіту.
+          </p>
+          <p class="about__text" data-ua="Вивчення програмування почав із мови Java, також тривалий час вивчав фреймворк Flutter (мова Dart)." data-en="I started learning programming with Java, and also spent a long time studying the Flutter framework (Dart language).">
+            Вивчення програмування почав із мови Java, також тривалий час вивчав фреймворк Flutter (мова Dart).
+          </p>
+          <p class="about__text" data-ua="Готовий до вивчення нового та реалізації надзвичайних проєктів." data-en="Ready to learn new things and implement extraordinary projects.">
+            Готовий до вивчення нового та реалізації надзвичайних проєктів.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section class="skills" id="skills">
+      <div class="container">
+        <h2 class="section-title" data-ua="Навички" data-en="Skills">Навички</h2>
+        <p class="skills__subtitle" data-ua="Я маю досвід роботи з наступними сервісами і мовами" data-en="I have experience working with the following tools and languages">
+          Я маю досвід роботи з наступними сервісами і мовами
+        </p>
+
+        <ul class="skills__grid">
+          <!-- Flutter -->
+          <li class="skill-card">
+            <img src="assets/images/skills/flutter.png" alt="Flutter" class="skill-card__icon">
+            <h3 class="skill-card__name">Flutter<br><span>(Dart framework)</span></h3>
+            <div class="skill-card__stars" aria-label="Рейтинг 3 з 5">
+              <img src="./assets/images/skills/dark_star.png" alt="" class="star">
+              <img src="./assets/images/skills/dark_star.png" alt="" class="star">
+              <img src="./assets/images/skills/dark_star.png" alt="" class="star">
+              <img src="./assets/images/skills/white_star.png" alt="" class="star">
+              <img src="./assets/images/skills/white_star.png" alt="" class="star">
+            </div>
+          </li>
+
+          <!-- Visual Studio Code -->
+          <li class="skill-card">
+            <img src="assets/images/skills/vsc.png" alt="Visual Studio Code" class="skill-card__icon">
+            <h3 class="skill-card__name">Visual Studio Code</h3>
+            <div class="skill-card__stars" aria-label="Рейтинг 4 з 5">
+              <img src="./assets/images/skills/dark_star.png" alt="" class="star">
+              <img src="./assets/images/skills/dark_star.png" alt="" class="star">
+              <img src="./assets/images/skills/dark_star.png" alt="" class="star">
+              <img src="./assets/images/skills/dark_star.png" alt="" class="star">
+              <img src="./assets/images/skills/white_star.png" alt="" class="star">
+            </div>
+          </li>
+
+          <!-- Java -->
+          <li class="skill-card">
+            <img src="./assets/images/skills/java.png" alt="Java" class="skill-card__icon">
+            <h3 class="skill-card__name">Java</h3>
+            <div class="skill-card__stars" aria-label="Рейтинг 2 з 5">
+              <img src="./assets/images/skills/dark_star.png" alt="" class="star">
+              <img src="./assets/images/skills/dark_star.png" alt="" class="star">
+              <img src="./assets/images/skills/white_star.png" alt="" class="star">
+              <img src="./assets/images/skills/white_star.png" alt="" class="star">
+              <img src="./assets/images/skills/white_star.png" alt="" class="star">
+            </div>
+          </li>
+
+          <!-- Figma -->
+          <li class="skill-card">
+            <img src="./assets/images/skills/figma.png" alt="Figma" class="skill-card__icon">
+            <h3 class="skill-card__name">Figma</h3>
+            <div class="skill-card__stars" aria-label="Рейтинг 2 з 5">
+              <img src="./assets/images/skills/dark_star.png" alt="" class="star">
+              <img src="./assets/images/skills/dark_star.png" alt="" class="star">
+              <img src="./assets/images/skills/white_star.png" alt="" class="star">
+              <img src="./assets/images/skills/white_star.png" alt="" class="star">
+              <img src="./assets/images/skills/white_star.png" alt="" class="star">
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO SECTION -->
+    <section class="portfolio section-gray" id="portfolio">
+      <div class="container">
+        <h2 class="section-title" data-ua="Портфоліо" data-en="Portfolio">Портфоліо</h2>
+
+        <article class="project">
+          <div class="project__gallery">
+            <figure class="project__shot">
+              <img src="./assets/images/portfolio/1.jpg" alt="Екран команд Formula 1 у додатку" class="project__img">
+            </figure>
+            <figure class="project__shot">
+              <img src="./assets/images/portfolio/2.jpg" alt="Деталі команди Mercedes AMG Petronas" class="project__img">
+            </figure>
+            <figure class="project__shot">
+              <img src="./assets/images/portfolio/3.jpg" alt="Профіль пілота Lewis Hamilton" class="project__img">
+            </figure>
+            <figure class="project__shot">
+              <img src="./assets/images/portfolio/4.jpg" alt="Карта трас Albert Park та Austin" class="project__img">
+            </figure>
+          </div>
+
+          <p class="project__description" data-ua="Улітку я розробив свій перший мобільний додаток на Flutter/Dart — «F1 - Introducing App». Це інтерактивний довідник, присвячений світу Формули-1." data-en="In the summer, I developed my first mobile app using Flutter/Dart — 'F1 - Introducing App'. It is an interactive guide dedicated to the world of Formula 1.">
+            Улітку я розробив свій перший мобільний додаток на Flutter/Dart — «F1 - Introducing App». Це інтерактивний довідник, присвячений світу Формули-1.
+          </p>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="contacts">
+    <div class="container container--narrow">
+      <h2 class="section-title" data-ua="Контакти" data-en="Contacts">Контакти</h2>
+      
+      <p class="footer__text" data-ua="Якщо хочете дізнатися більше, або поспілкуватися ?<br>Пишіть!" data-en="Want to know more or just chat?<br>Send a message!">
+        Якщо хочете дізнатися більше, або поспілкуватися ?<br>Пишіть!
+      </p>
+
+      <a href="https://t.me/TMaks486" class="footer__btn" data-ua="Написати" data-en="Send message">Написати</a>
+
+      <ul class="socials">
+        <li class="socials__item">
+          <a href="https://t.me/TMaks486" class="socials__link" aria-label="Telegram">
+            <img src="./assets/images/socials/telegram.svg" alt="Telegram" class="socials__icon">
+          </a>
+        </li>
+        <li class="socials__item">
+          <a href="#" class="socials__link" aria-label="Viber">
+            <img src="./assets/images/socials/viber.svg" alt="Viber" class="socials__icon">
+          </a>
+        </li>
+        <li class="socials__item">
+          <a href="mailto:tsygankomaksim486@gmail.com" class="socials__link" aria-label="Email">
+            <img src="./assets/images/socials/email.svg" alt="Email" class="socials__icon">
+          </a>
+        </li>
+      </ul>
+
+      <p class="footer__caption" data-ua="Знаходьте мене у <a href='https://t.me/TMaks486'>Telegram</a>, <a href='#'>Viber</a> або на <a href='mailto:tsygankomaksim486@gmail.com'>Email</a>" data-en="Find me on <a href='https://t.me/TMaks486'>Telegram</a>, <a href='#'>Viber</a> or via <a href='mailto:tsygankomaksim486@gmail.com'>Email</a>">
+        Знаходьте мене у <a href="https://t.me/TMaks486">Telegram</a>, <a href="#">Viber</a> або на <a href="mailto:tsygankomaksim486@gmail.com">Email</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- JS виключно для мобільного бургер-меню та перемикача мови -->
+  <script>
+    const burgerBtn = document.getElementById('burger-btn');
+    const navMenu = document.getElementById('nav-menu');
+    const navLinks = document.querySelectorAll('.nav__link');
+    const langBtns = document.querySelectorAll('.lang-btn');
+    const translatableEls = document.querySelectorAll('[data-ua]');
+
+    // Мобільне меню
+    burgerBtn.addEventListener('click', () => {
+      const isOpen = navMenu.classList.toggle('nav__list--open');
+      burgerBtn.classList.toggle('burger--active');
+      burgerBtn.setAttribute('aria-expanded', isOpen);
+      document.body.classList.toggle('no-scroll', isOpen);
+    });
+
+    navLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        navMenu.classList.remove('nav__list--open');
+        burgerBtn.classList.remove('burger--active');
+        burgerBtn.setAttribute('aria-expanded', 'false');
+        document.body.classList.remove('no-scroll');
+      });
+    });
+
+    // Перемикач мови UA / EN
+    langBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const selectedLang = btn.dataset.lang;
+
+        langBtns.forEach(b => {
+          b.classList.toggle('lang-btn--active', b.dataset.lang === selectedLang);
+        });
+
+        translatableEls.forEach(el => {
+          el.innerHTML = el.dataset[selectedLang];
+        });
+
+        document.documentElement.lang = selectedLang === 'ua' ? 'uk' : 'en';
+      });
+    });
+  </script>
+</body>
+</html>
